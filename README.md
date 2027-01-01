@@ -1,16 +1,14 @@
-## Hi there 👋
+<!-- profile:generated -->
+# Hi, I'm OscarGresham
 
-<!--
-**OscarGresham/OscarGresham** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+OscarGresham로 작은 도구와 서비스를 만듭니다.
 
-Here are some ideas to get you started:
+### Currently working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Building and documenting small projects.
+
+<img src="https://github-profile-trophy.vercel.app/?username=OscarGresham&theme=merko&no-frame=true&row=1&column=4" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=OscarGresham&theme=merko&hide_border=true" />
+
+![Profile views](https://komarev.com/ghpvc/?username=OscarGresham&color=F05138)
